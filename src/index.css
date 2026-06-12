@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Fraunces", ui-serif, Cambria, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Natural Tones - Warm Ivory/Chalk & Sand Palette */
+  --color-brick-50: #FDFCF8;
+  --color-brick-100: #F7F5EE;
+  --color-brick-200: #E8E4D9;
+  --color-brick-300: #D8D2C4;
+  --color-brick-400: #C4BDAE;
+  --color-brick-500: #AB9E8E;
+  --color-brick-600: #8C8070;
+  --color-brick-700: #6B6B63;
+  --color-brick-800: #4A4A45;
+  --color-brick-900: #2D2D2A;
+  --color-brick-950: #161614; /* fallback */
+
+  /* Firehouse Slate & Olive Green mappings (Primary Brand Color `#556B2F`) */
+  --color-fire-50: #F4F6F2;
+  --color-fire-100: #E5EAE1;
+  --color-fire-200: #CDD9C4;
+  --color-fire-300: #AABD9C;
+  --color-fire-400: #7E9C6E;
+  --color-fire-500: #556B2F;
+  --color-fire-600: #556B2F;
+  --color-fire-700: #465826;
+  --color-fire-800: #38471F;
+  --color-fire-900: #2A3517;
+  --color-fire-950: #1B220E;
+
+  /* Sage Green Palette (Matches Natural Tones) */
+  --color-sage-50: #F4F6F2;
+  --color-sage-100: #E5EAE1;
+  --color-sage-200: #CDD9C4;
+  --color-sage-300: #AABD9C;
+  --color-sage-400: #7E9C6E;
+  --color-sage-500: #556B2F;
+  --color-sage-600: #465826;
+  --color-sage-700: #38471F;
+  --color-sage-800: #2A3517;
+  --color-sage-900: #1B220E;
+  --color-sage-950: #0E1207;
+
+  /* Stone/Slate Override for Natural Tones Charcoal (#2D2D2A) / Grey (#6B6B63, #4A4A45, #8C8C84) */
+  --color-stone-50: #FDFCF8;
+  --color-stone-100: #F7F5EE;
+  --color-stone-200: #E8E4D9;
+  --color-stone-300: #D8D2C4;
+  --color-stone-400: #8C8C84;
+  --color-stone-500: #6B6B63;
+  --color-stone-600: #6B6B63;
+  --color-stone-700: #4A4A45;
+  --color-stone-800: #4A4A45;
+  --color-stone-900: #2D2D2A;
+  --color-stone-950: #2D2D2A;
+
+  /* Charcoal override */
+  --color-charcoal-50: #FDFCF8;
+  --color-charcoal-900: #2D2D2A;
+}
+
+.bg-radial-glow {
+  background: radial-gradient(circle at 80% 20%, #ffe8d6 0%, transparent 45%),
+              radial-gradient(circle at 15% 85%, #ffdcb4 0%, transparent 40%),
+              radial-gradient(circle at 50% 50%, #fdfcf8 0%, #faf8f5 100%);
+}
+
+.bg-beer-banner {
+  background-image: linear-gradient(180deg, rgba(19, 21, 18, 0.95) 0%, rgba(19, 21, 18, 0.98) 100%),
+                    url("https://images.unsplash.com/photo-1538220856186-0be0c085984d?auto=format&fit=crop&w=1200&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+body {
+  background: radial-gradient(circle at 80% 20%, #ffe8d6 0%, transparent 45%),
+              radial-gradient(circle at 15% 85%, #ffdcb4 0%, transparent 40%),
+              radial-gradient(circle at 50% 50%, #fdfcf8 0%, #faf8f5 100%);
+  color: #2D2D2A;
+  font-family: var(--font-sans);
+}
+
+/* Custom fade animations & scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-brick-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-brick-300);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brick-400);
+}

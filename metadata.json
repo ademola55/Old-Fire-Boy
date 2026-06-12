@@ -1,0 +1,6 @@
+{
+  "name": "The Old Fire Station Salford",
+  "description": "An interactive digital showcase for The Old Fire Station café, bar, and bakery in Salford, featuring fresh bakery schedules, Lark Hill Brewery taplists, real-time open status, and sustainability metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
